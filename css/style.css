@@ -153,3 +153,14 @@ a{color:inherit;text-decoration:none}
 .reset-btn.armed{border-color:#d97757;color:#ffd2bd;background:rgba(217,119,87,.12)}
 @media(max-width:420px){.card{padding:14px}.ar{font-size:19px}.card-top{gap:9px}.tab{font-size:8px}}
 @media(prefers-reduced-motion:reduce){.card,.page.entering,.sweep.run{animation:none!important}}
+
+
+/* Kaynak bilgisi ve veri içe aktarma */
+.credit{margin:12px 0 4px;padding:13px 15px;border-radius:14px;border:1px solid rgba(212,175,55,.3);background:rgba(212,175,55,.05);font-size:11px;line-height:1.75;color:var(--muted);text-align:left}
+.credit b.head{display:block;color:var(--gold2);font-size:12px;letter-spacing:.7px;margin-bottom:6px}
+.credit code{color:var(--gold);font-size:10px}
+.credit[hidden]{display:none}
+.okunus-yok{color:var(--muted);opacity:.7;font-style:italic;font-size:11.5px;margin-top:6px}
+.data-tools{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:10px;margin:13px 0 4px}
+.data-status{color:var(--muted);font-size:10px;text-align:center;line-height:1.6}
+.visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
