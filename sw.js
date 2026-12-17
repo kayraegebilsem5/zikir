@@ -1,5 +1,5 @@
 'use strict';
-const CACHE_NAME = 'zikir-nur-v4';
+const CACHE_NAME = 'zikir-nur-v5';
 const APP_SHELL = [
   './',
   './index.html',
