@@ -1,0 +1,18 @@
+{
+  "status": "rebuild-required",
+  "surahCount": 114,
+  "ayahCount": 6236,
+  "arapca": "Tanzil Quran Text (Uthmani, Version 1.1) · Tanzil Project",
+  "arapcaLisans": "Creative Commons Attribution 3.0; Tanzil şartları gereği metin değiştirilmeden kopyalanır.",
+  "arapcaKaynak": "https://tanzil.net/",
+  "meal": "QuranEnc Turkish Translation - Rowwad Translation Center",
+  "mealKey": "turkish_rwwad",
+  "mealVersion": "build sırasında QuranEnc API listesinden alınacak",
+  "mealLisans": "QuranEnc yeniden yayımlama koşulları: metin değiştirilmeden kullanılmalı; yayıncı, kaynak, sürüm ve transcript bilgisi korunmalı; güncellemeler takip edilmeli.",
+  "mealKaynak": "https://quranenc.com/tr/home/api/",
+  "okunus": "Eklenmedi",
+  "okunusNotu": "Kaynak ve izin doğrulanmış toplu okunuş dosyası bulunmadığından üretilmedi.",
+  "tarih": "Veri üretildiğinde otomatik yazılır.",
+  "dogrulama": "Betik çalıştırıldığında 114 sûre / 6236 âyet ve tüm eşleşmeler doğrulanır. Mevcut quran.json henüz bu kapsama sahip değildir.",
+  "arac": "tools/build-quran.mjs"
+}
