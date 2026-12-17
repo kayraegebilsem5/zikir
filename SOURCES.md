@@ -60,3 +60,13 @@ Uygulamanın Sûreler sayfasında Kuran.com'un ilgili bölümlerine doğrudan ba
 - Siyer ve ilmihal: Kuran.com ana menüsündeki ilgili bölümler.
 
 Bu bağlantılar harici kaynağı açar; Kuran.com'a ait metin, ses, meal veya arayüz verileri izin alınmadan kopyalanıp bu depoda yeniden yayımlanmaz. İçeriklerin doğruluğu ve yayın hakları, her bir metnin kendi yayıncısı ve lisansına göre değerlendirilmelidir.
+
+
+## Tam Arapça metin (yayındaki quran.json)
+
+- 114 sûre / 6.236 âyet doğrulandı.
+- Arapça metin: Tanzil Project Uthmani Version 1.1; TarteelAI/quran-assets deposundaki Tanzil metin kopyası kullanıldı.
+- Tanzil şartları: metin birebir korunur, değiştirilmez; kaynak ve https://tanzil.net/ bağlantısı belirtilir; telif bildirimi korunur.
+- Kaynak kopyası: https://github.com/TarteelAI/quran-assets/blob/main/text/quran-uthmani.txt
+- Türkçe meal: bu depoda çoğaltılmıyor; Kuran.com meal sayfasına harici bağlantı veriliyor. Tanzil çeviri dosyaları yalnızca ticari olmayan kullanım içindir ve başka bir web sitesinde yeniden dağıtım için ayrıca izin gerekir.
+- Okunuş: lisansı ve kaynağı doğrulanmış toplu veri olmadığı için eklenmedi.
