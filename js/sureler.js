@@ -43,7 +43,7 @@ function applyDataset(obj,meta,silent){
       if(!Array.isArray(v)||v.length<3){bad.push(key+': Arapça / okunuş / meâl alanı eksik');break;}
       if(typeof v[0]!=='string'||!v[0]||!ARABIC.test(v[0])){bad.push(key+': Arapça metin doğrulanamadı');break;}
       if(typeof v[1]!=='string'){bad.push(key+': okunuş alanı metin değil');break;}
-      if(typeof v[2]!=='string'||!v[2].trim()||/IMPORT|undefined|\bnull\b/i.test(v[2])){bad.push(key+': meâl boş veya yer tutucu');break;}
+      if(typeof v[2]!=='string'||(!v[2].trim()&&!(meta&&meta.mealExternal))||/IMPORT|undefined|\bnull\b/i.test(v[2])){bad.push(key+': meâl boş veya yer tutucu');break;}
     }
   }
   if(bad.length){if(!silent)ZN.toast('Doğrulama başarısız: '+bad[0]);else console.warn('quran.json doğrulanamadı:',bad.slice(0,8));sayStatus('Kısmi metin: '+numericKeys.length+'/114 sûre. Tam veri için node tools/build-quran.mjs komutunu çalıştırıp quran.json ve attribution.json dosyalarını yükleyin.');return false;}
