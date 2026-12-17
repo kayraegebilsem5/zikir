@@ -1,16 +1,17 @@
 {
-  "status": "complete-arabic-meal-external",
+  "status": "complete-arabic-meal-official-pdf-link",
   "surahCount": 114,
   "ayahCount": 6236,
   "arapca": "Tanzil Quran Text (Uthmani, Version 1.1) · Tanzil Project (verified distribution copy from TarteelAI/quran-assets)",
   "arapcaLisans": "Creative Commons Attribution 3.0; verbatim copy only, no changes. Tanzil copyright notice retained in SOURCES.md.",
   "arapcaKaynak": "https://tanzil.net/ · https://github.com/TarteelAI/quran-assets/tree/main/text",
-  "meal": "Türkçe meal: Kuran.com üzerinden harici bağlantı",
-  "mealKaynak": "https://www.kuran.com/kuran-meali",
+  "meal": "Diyanet İşleri Başkanlığı Kur’an-ı Kerim Meâli (resmî PDF bağlantısı)",
+  "mealKaynak": "https://webdosya.diyanet.gov.tr/kuran/kuranikerim/dosyalar/document/kuran_meal.pdf",
   "mealExternal": true,
-  "mealLisans": "Meal text is not bundled or redistributed. It opens at Kuran.com, the source website.",
+  "mealLisans": "PDF'nin telif sayfasında © Diyanet İşleri Başkanlığı ibaresi yer alır. Metin uygulamaya kopyalanmamıştır; resmî PDF kaynağında açılır.",
   "okunus": "Eklenmedi",
   "okunusNotu": "Doğrulanmış ve yeniden yayımlama izni açık bir toplu okunuş kaynağı bulunmadığından boş bırakıldı.",
   "tarih": "2026-12-17",
-  "dogrulama": "114 sûre / 6.236 âyet; Arabic text count and verse keys matched against full uploaded tr.vakfi file. Translation itself is not bundled."
+  "dogrulama": "114 sûre / 6.236 âyet; Arabic text count and verse keys matched against full uploaded tr.vakfi file. Translation itself is not bundled.",
+  "mealYayinci": "Diyanet İşleri Başkanlığı · 2011"
 }
