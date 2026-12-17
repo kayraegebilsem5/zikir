@@ -166,3 +166,12 @@ a{color:inherit;text-decoration:none}
 .visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 
 .credit-links{margin-top:8px;padding-top:8px;border-top:1px solid rgba(212,175,55,.16);font-size:10px;color:var(--gold)}.credit-links a{color:var(--gold2);text-decoration:underline;text-underline-offset:3px}.credit-links a:hover{color:#fff}
+
+/* Zikir sayacı dokunma alanı ve animasyonu */
+.ring-container .progress-ring{pointer-events:none;z-index:0}
+.ring-container .bead{position:relative;z-index:2;pointer-events:auto;touch-action:manipulation;-webkit-appearance:none;appearance:none}
+.bead.pulse{animation:beadPulse .34s ease-out}
+@keyframes beadPulse{0%{transform:scale(1)}45%{transform:scale(.94);box-shadow:inset 0 0 42px rgba(212,175,55,.2),0 0 0 15px rgba(212,175,55,.12),0 12px 32px rgba(0,0,0,.3)}100%{transform:scale(1)}}
+.ring-container.celebrate{animation:ringCelebrate .75s ease}
+@keyframes ringCelebrate{0%,100%{transform:scale(1)}35%{transform:scale(1.035)}70%{transform:scale(.99)}}
+@media(prefers-reduced-motion:reduce){.bead.pulse,.ring-container.celebrate{animation:none!important}}
