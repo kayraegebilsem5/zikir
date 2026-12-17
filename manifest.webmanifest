@@ -1,0 +1,12 @@
+{
+  "name": "Zikir & Nur",
+  "short_name": "Zikir & Nur",
+  "description": "Zikir sayacı, Esmâ-ül Hüsnâ, Kur'an sûreleri ve kıble pusulası.",
+  "lang": "tr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#072b22",
+  "theme_color": "#072b22",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
