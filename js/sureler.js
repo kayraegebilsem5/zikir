@@ -63,7 +63,7 @@ function openSurah(no){
   $('sheetBody').innerHTML=verses.length?verses.map(function(v,i){
     return '<article class="ayah"><div class="ayah-no">ÂYET '+(i+1)+'</div><div class="ayah-ar" lang="ar" dir="rtl">'+ZN.esc(v[0])+'</div>'+
       (v[1]?'<div class="ayah-ok">'+ZN.esc(v[1])+'</div>':'<div class="okunus-yok">Türkçe okunuş verisi eklenmedi.</div>')+
-      '<div class="ayah-tr">'+ZN.esc(v[2])+'</div></article>';
+      (v[2]?'<div class="ayah-tr">'+ZN.esc(v[2])+'</div>':(creditMeta&&creditMeta.mealExternal?'<div class="ayah-tr"><a href="https://www.kuran.com/kuran-meali" target="_blank" rel="noopener noreferrer">Türkçe meali Kuran.com\'da aç</a></div>':''))+'</article>';
   }).join(''):'<div class="empty">Bu sûre için tam âyet metni henüz yüklenmedi. 114 sûre / 6.236 âyetlik doğrulanmış quran.json dosyasını üretip depoya ekleyin veya JSON içe aktar düğmesini kullanın.</div>';
   if(creditMeta)showCredit(creditMeta);
   ZN.openSheet();
