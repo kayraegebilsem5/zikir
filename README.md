@@ -1,21 +1,27 @@
 # Zikir & Nur
 
-Mobil ve masaüstü uyumlu, dört sayfalı bir web uygulaması:
+Dört sayfalı, mobil uyumlu bir web uygulaması:
 
-- **Zikir sayacı:** Sayaç, seçilen Esmâ ve 33/99/100 zikir hedefi tarayıcıda saklanır.
-- **Esmâ-ül Hüsnâ:** 99 isim, anlamları ve arama.
-- **Kur'an sûreleri:** 114 sûrenin listesi, Mekkî/Medenî filtresi ve pakette bulunan âyet metinleri.
-- **Kıble pusulası:** Şehir koordinatına göre kıble açısı; izin verilirse cihazın mevcut GPS konumuna göre daha hassas hesaplama ve cihaz sensörü desteği.
-- **PWA:** HTTPS üzerinden açıldığında uygulama dosyaları önbelleğe alınır ve sonraki açılışlarda çevrimdışı kullanım desteklenir.
+- Zikir sayacı ve Esmâ seçimi (33 / 99 / 100 hedefleri)
+- 99 Esmâ-ül Hüsnâ ve anlamları
+- 114 sûrenin temel bilgileri, arama ve Mekkî/Medenî filtresi
+- Kıble pusulası, şehir veya GPS konumu ve cihaz yön sensörü
+- PWA / çevrimdışı önbellekleme
 
-## Çalıştırma
+## Kur'an metnini 114 sûreye tamamlama
 
-GitHub Pages gibi HTTPS destekli statik barındırmada açılması önerilir. index.html doğrudan tarayıcıda da açılabilir; ancak tarayıcı güvenlik kuralları nedeniyle GPS, pusula sensörü ve çevrimdışı uygulama kurulumu gibi özellikler HTTPS gerektirebilir.
+Sitedeki `quran.json` dosyası, bu commit itibarıyla henüz 6.236 âyetin tamamını içermiyor. Tam veri üretmek için:
 
-## Veri kapsamı
+1. Tanzil indirme sayfasından Uthmani, âyet numaralı TXT dosyasını indir: https://tanzil.net/download/
+2. Dosyayı bilgisayarında `tools/kaynak/quran-uthmani.txt` konumuna koy.
+3. Node.js 18 veya üzeri ile `node tools/build-quran.mjs` komutunu çalıştır.
+4. Betik, varsayılan olarak QuranEnc'in yeniden yayımlama koşulları bulunan Türkçe `turkish_rwwad` meâlini API üzerinden alır; isteğe bağlı okunuş dosyası varsa onu da ekler.
+5. Üretilen `quran.json` ve `attribution.json` dosyalarını GitHub deposunun köküne yükle.
 
-js/data.js içinde 99 Esmâ ve 114 sûreye ait temel bilgiler bulunur. quran.json dosyasında bu sürümde 14 sûre için Arapça metin, okunuş ve meâl verisi vardır. Diğer sûrelerin tam âyet metni pakette olmadığı için uygulama bunu açıkça belirtir; eksik metin uydurulmaz.
+`tools/` klasörü ve ham kaynak dosyaları web sitesine yüklenmek zorunda değildir.
 
-## Güncelleme
+### Diyanet meâli
 
-Uygulama dosyaları değiştirildiğinde Service Worker önbelleği sürümü sw.js içindeki CACHE_NAME değeri artırılarak yenilenebilir.
+Diyanet meâlinin tam metnini herkese açık GitHub deposuna / web sitesine yeniden yayımlamak için hak sahibinin izin koşulları ayrıca doğrulanmalıdır. Kişisel kullanım dosyasını otomatik olarak public depoya yüklemeyin. Üretim betiği özel meâl dosyası kullanımını ancak yeniden yayımlama izni açıkça onaylandığında açar.
+
+Ayrıntılı kaynak ve lisans bilgisi: [SOURCES.md](SOURCES.md)
