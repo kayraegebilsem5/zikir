@@ -46,7 +46,7 @@ function applyDataset(obj,meta,silent){
       if(typeof v[2]!=='string'||!v[2].trim()||/IMPORT|undefined|\bnull\b/i.test(v[2])){bad.push(key+': meâl boş veya yer tutucu');break;}
     }
   }
-  if(bad.length){if(!silent)ZN.toast('Doğrulama başarısız: '+bad[0]);else console.warn('quran.json doğrulanamadı:',bad.slice(0,8));sayStatus('Tam metin yüklenemedi. Mevcut sûre bilgileri görüntüleniyor.');return false;}
+  if(bad.length){if(!silent)ZN.toast('Doğrulama başarısız: '+bad[0]);else console.warn('quran.json doğrulanamadı:',bad.slice(0,8));sayStatus('Kısmi metin: '+numericKeys.length+'/114 sûre. Tam veri için node tools/build-quran.mjs komutunu çalıştırıp quran.json ve attribution.json dosyalarını yükleyin.');return false;}
   for(var no=1;no<=114;no++)ZN.TAM[String(no)]=obj[String(no)];
   try{localStorage.setItem('zm_quran',JSON.stringify(obj));if(meta)localStorage.setItem('zm_quran_meta',JSON.stringify(meta));}catch(e){console.warn('Tarayıcı depolaması dolu; metin quran.json üzerinden yüklendi.');}
   showCredit(meta||{});draw();
@@ -71,7 +71,7 @@ function openSurah(no){
 search.addEventListener('input',draw);
 document.querySelectorAll('[data-filter]').forEach(function(button){button.addEventListener('click',function(){filter=button.dataset.filter;document.querySelectorAll('[data-filter]').forEach(function(item){item.classList.toggle('on',item===button);});draw();});});
 var input=$('fileInput'),button=$('importBtn');
-if(button&&input){button.addEventListener('click',function(){input.click();});input.addEventListener('change',function(event){var file=event.target.files&&event.target.files[0];if(!file)return;var reader=new FileReader();reader.onload=function(){try{var parsed=JSON.parse(reader.result);var meta=null;try{meta=JSON.parse(localStorage.getItem('zm_quran_meta')||'null');}catch(e){}if(applyDataset(parsed,meta,false))ZN.toast('Kur’an verisi yüklendi.');}catch(e){ZN.toast('JSON okunamadı; dosya biçimini kontrol edin.');}};reader.onerror=function(){ZN.toast('Dosya okunamadı.');};reader.readAsText(file,'utf-8');input.value='';});}
+if(button&&input){button.addEventListener('click',function(){input.click();});input.addEventListener('change',function(event){var file=event.target.files&&event.target.files[0];if(!file)return;var reader=new FileReader();reader.onload=function(){try{var parsed=JSON.parse(reader.result);if(file.name==='attribution.json'){localStorage.setItem('zm_quran_meta',JSON.stringify(parsed));creditMeta=parsed;ZN.toast('Kaynak bilgileri kaydedildi.');return;}var meta=null;try{meta=JSON.parse(localStorage.getItem('zm_quran_meta')||'null');}catch(e){}if(applyDataset(parsed,meta,false))ZN.toast('Kur’an verisi yüklendi.');}catch(e){ZN.toast('JSON okunamadı; dosya biçimini kontrol edin.');}};reader.onerror=function(){ZN.toast('Dosya okunamadı.');};reader.readAsText(file,'utf-8');input.value='';});}
 draw();
 
 /* Önce tarayıcı belleği, sonra depo dosyası; kısmi veri hiçbir zaman 114 sûre diye gösterilmez. */
