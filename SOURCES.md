@@ -46,3 +46,17 @@ Diyanet İşleri Başkanlığı meâli telif koruması altında olabilir. Kişis
 5. Bu iki dosyayı aynı GitHub deposuna yükle. `tools/` klasörü ve ham kaynak metinler web sitesine yüklenmek zorunda değildir.
 
 Doğrulama: `node tools/build-quran.mjs --verify`
+
+
+## Kuran.com bağlantıları
+
+Uygulamanın Sûreler sayfasında Kuran.com'un ilgili bölümlerine doğrudan bağlantılar sunulur:
+
+- Kur'an-ı Kerim okuyucu: https://www.kuran.com/kuran-i-kerim
+- Türkçe meal: https://www.kuran.com/kuran-meali
+- Kelime meali: https://www.kuran.com/kelime-meali
+- Tefsir: https://www.kuran.com/tefsir
+- Hadis: https://www.kuran.com/hadisler
+- Siyer ve ilmihal: Kuran.com ana menüsündeki ilgili bölümler.
+
+Bu bağlantılar harici kaynağı açar; Kuran.com'a ait metin, ses, meal veya arayüz verileri izin alınmadan kopyalanıp bu depoda yeniden yayımlanmaz. İçeriklerin doğruluğu ve yayın hakları, her bir metnin kendi yayıncısı ve lisansına göre değerlendirilmelidir.
