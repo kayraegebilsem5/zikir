@@ -50,10 +50,10 @@ Doğrulama: `node tools/build-quran.mjs --verify`
 
 ## Kuran.com bağlantıları
 
-Uygulamanın Sûreler sayfasında Kuran.com'un ilgili bölümlerine doğrudan bağlantılar sunulur:
+Uygulamanın Sûreler sayfasında Diyanet'in resmî meâl PDF'sine doğrudan bağlantı sunulur:
 
 - Kur'an-ı Kerim okuyucu: https://www.kuran.com/kuran-i-kerim
-- Türkçe meal: https://www.kuran.com/kuran-meali
+- Türkçe meâl PDF: https://webdosya.diyanet.gov.tr/kuran/kuranikerim/dosyalar/document/kuran_meal.pdf
 - Kelime meali: https://www.kuran.com/kelime-meali
 - Tefsir: https://www.kuran.com/tefsir
 - Hadis: https://www.kuran.com/hadisler
@@ -68,5 +68,5 @@ Bu bağlantılar harici kaynağı açar; Kuran.com'a ait metin, ses, meal veya a
 - Arapça metin: Tanzil Project Uthmani Version 1.1; TarteelAI/quran-assets deposundaki Tanzil metin kopyası kullanıldı.
 - Tanzil şartları: metin birebir korunur, değiştirilmez; kaynak ve https://tanzil.net/ bağlantısı belirtilir; telif bildirimi korunur.
 - Kaynak kopyası: https://github.com/TarteelAI/quran-assets/blob/main/text/quran-uthmani.txt
-- Türkçe meal: bu depoda çoğaltılmıyor; Kuran.com meal sayfasına harici bağlantı veriliyor. Tanzil çeviri dosyaları yalnızca ticari olmayan kullanım içindir ve başka bir web sitesinde yeniden dağıtım için ayrıca izin gerekir.
+- Türkçe meâl: Diyanet İşleri Başkanlığı'nın 2011 tarihli resmî PDF yayınına harici bağlantı verilir. PDF'nin telif sayfasında © Diyanet İşleri Başkanlığı ibaresi bulunduğundan, metin bu depoya kopyalanmamıştır; yeniden yayımlama izni alınmadan çoğaltılmaz.
 - Okunuş: lisansı ve kaynağı doğrulanmış toplu veri olmadığı için eklenmedi.
