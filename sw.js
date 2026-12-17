@@ -16,6 +16,7 @@ const APP_SHELL = [
   './manifest.webmanifest',
   './icon.svg',
   './quran.json',
+  './attribution.json',
   './assets/kapak.png'
 ];
 self.addEventListener('install', event => {
